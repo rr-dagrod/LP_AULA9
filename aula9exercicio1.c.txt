@@ -1,0 +1,20 @@
+#include <stdio.h>
+
+int main() {
+    int dia[7], dados[7], sim = 0, nao = 0;
+    printf("insira 1 para SIM, 0 para NÃO:\n");
+    for(int i = 0; i < 7; i++) {
+        printf("choveu no dia %d?\n", i+1);
+        scanf("%d", &dados[i]);
+        
+        if (dados[i] == 1) {
+            sim++;
+        }
+        else {
+            nao++;
+        }
+    }
+    float porcentagem = ((float)sim / 7) * 100;
+    printf("\nResultado: %.2f%% dos dias choveu.", porcentagem);
+    return 0;
+}
